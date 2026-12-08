@@ -1,6 +1,6 @@
 # 極小つくよみちゃん / Tiny Tsukuyomi-chan
 
-ufiesiaによる日本語会話AIの教育・研究用サンプル（非公式）です。事前学習済みモデルを使用せず、改行区切りの小規模な会話データから学習したTransformerです。
+ufiesiaおよびpyainoによる日本語会話AIの教育・研究用サンプル（非公式）です。事前学習済みモデルを使用せず、改行区切りの小規模な会話データから学習したTransformerです。
 
 | 設定 | 値 |
 |---|---|
@@ -15,7 +15,7 @@ ufiesiaによる日本語会話AIの教育・研究用サンプル（非公式�
 
 ## 実行 / Run
 
-対応する[ufiesia](https://github.com/a1160h/ufiesia)（2026年12月の改修版）と依存ライブラリが必要です。Python 3.12.8で元の教材版を確認済みです。
+対応する[ufiesia](https://github.com/a1160h/ufiesia) または [pyaino](https://github.com/a1160h/pyaino)（2026年12月の改修版）と、それぞれの依存ライブラリが必要です。ufiesia版はPython 3.12.8で動作確認済みです。
 
 配布ファイルには学習済みパラメータ `params/GPTつくよみちゃん会話` とTokenizer辞書 `params/tokenizerつくよみちゃん会話` が含まれています。Tsukuyomiディレクトリから次を実行します。
 
@@ -23,7 +23,15 @@ ufiesiaによる日本語会話AIの教育・研究用サンプル（非公式�
 python ufiesia/generate_GPT.py
 ```
 
-CPU/NumPyで動作する構成です。空入力で終了します。各入力は独立して処理し、会話履歴は保持しません。小規模モデルのため、不自然・不正確な出力や学習文の再現があり得ます。重要な判断には使用しないでください。pickle形式の資産は信頼できる配布元のものだけを読み込んでください。
+pyaino版の場合は次を実行します。
+
+```sh
+python pyaino/generate_GPT.py
+```
+
+両版のプログラムの違いはライブラリのimport文だけです。学習済みパラメータとTokenizer辞書は共通の `params/` を参照します。
+
+CPU/NumPyで動作する構成です。ニューラルネットワークの演算にPyTorch、TensorFlow、Transformers、CuPy、CUDAは必要ありません。空入力で終了します。各入力は独立して処理し、会話履歴は保持しません。小規模モデルのため、不自然・不正確な出力や学習文の再現があり得ます。重要な判断には使用しないでください。pickle形式の資産は信頼できる配布元のものだけを読み込んでください。
 
 ## 学習 / Training
 
@@ -33,8 +41,14 @@ CPU/NumPyで動作する構成です。空入力で終了します。各入力�
 python ufiesia/train_GPT.py
 ```
 
+pyaino版の場合は次を実行します。
+
+```sh
+python pyaino/train_GPT.py
+```
+
 ## English
-A tiny Japanese character-level Transformer trained from scratch on a small newline-separated dialogue dataset. This educational example runs on CPU with NumPy, using ufiesia. The training corpus is not redistributed. The model may reproduce training responses and does not maintain conversation history. 
+A tiny Japanese character-level Transformer trained from scratch on a small newline-separated dialogue dataset. This educational example runs on CPU with NumPy, using ufiesia or pyaino. Both examples reference the same model weights and tokenizer; their source code differs only in library imports. The training corpus is not redistributed. The model may reproduce training responses and does not maintain conversation history. 
 
 ## Credit and terms
 学習データ: つくよみちゃん会話AI育成計画 / Tsukuyomi-chan dialogue dataset
