@@ -24,7 +24,7 @@ pyainoは自動微分を備えたdefine-by-run方式、ufiesiaはdefine-and-run�
 ```text
 Qwen3-0.6B/
     chat_Qwen3_pyaino_thinking.py
-    chat_Qwen3_pyaino_thinking_ufiesia.py
+    chat_Qwen3_ufiesia_thinking.py
     Qwen3-0.6B_pyaino_bf16.pkl   (別途ダウンロード)
     requirements.txt
     README.md
