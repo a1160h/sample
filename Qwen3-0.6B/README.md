@@ -74,7 +74,7 @@ python chat_Qwen3_pyaino_thinking.py
 ufiesia版：
 
 ```sh
-python chat_Qwen3_pyaino_thinking_ufiesia.py
+python chat_Qwen3_ufiesia_thinking.py
 ```
 
 どちらもIDLEから実行することができます。その際も重みをプログラムと同じフォルダに配置してください。
