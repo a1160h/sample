@@ -5,7 +5,7 @@ ufiesiaおよびpyainoによる日本語会話AIの教育・研究用サンプ�
 
 PythonやGPUを必要とせず、Windows PC上で手軽に極小つくよみちゃんを動かすことができます。
 
-**[Tsukuyomi.exe をダウンロード / Download (34.4 MB)](https://github.com/a1160h/sample/raw/main/Tsukuyomi/Tsukuyomi.exe)**
+**[Tsukuyomi.exe をダウンロード / Download (24.3 MB)](https://github.com/a1160h/sample/raw/main/Tsukuyomi/Tsukuyomi.exe)**
 
 ダウンロードした実行ファイルをダブルクリックするだけで起動します。
 
@@ -28,7 +28,7 @@ PythonやGPUを必要とせず、Windows PC上で手軽に極小つくよみち�
 A standalone Japanese conversational language model for Windows.
 Simply download and run the executable.
 
-- File size: 34.4 MB
+- File size: 24.3 MB
 - No Python installation required
 - No GPU required
 - Fully offline operation
